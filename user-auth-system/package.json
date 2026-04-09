@@ -1,0 +1,16 @@
+{
+  "name": "user-auth-system",
+  "version": "1.0.0",
+  "description": "Beginner user authentication API using Express and SQLite",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "express": "^4.21.2",
+    "sqlite3": "^5.1.7",
+    "validator": "^13.15.15"
+  }
+}
